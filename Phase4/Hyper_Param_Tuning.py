@@ -124,8 +124,7 @@ print("="*70)
 # Identify best degree based on Test R2
 best_idx = np.argmax(test_r2s)
 best_deg = degrees[best_idx]
-print(f"\nConclusion: Polynomial Degree {best_deg} performed the best on the test set,
-    achieving the highest Test R2 score of {test_r2s[best_idx]:.4f}.")
+print(f"\nConclusion: Polynomial Degree {best_deg} performed the best on the test set, achieving the highest Test R2 score of {test_r2s[best_idx]:.4f}.")
 print("="*70)
 
 # --- Visualization Graph 1 Hyperparameter Tuning Results (Train vs Test R2) --- Paola
@@ -151,7 +150,8 @@ y_test_pred_best = best_model.predict(X_test)
 
 plt.figure(figsize=(11, 5))
 plt.plot(test_dates, y_test, label='Actual Peak Demand', color='black', linewidth=2, marker='o')
-plt.plot(test_dates, y_test_pred_best, label=f'Predicted (Best - Degree {best_deg})', color='crimson', linewidth=2, linestyle='--', marker='x')
+plt.plot(test_dates, y_test_pred_best, label=f'Predicted (Best - Degree {best_deg})',
+        color='crimson', linewidth=2, linestyle='--', marker='x')
 plt.title(f'Actual vs Predicted Peak Energy Demand (Best Model: Degree {best_deg})')
 plt.xlabel('Date')
 plt.ylabel('Peak Demand (MW)')
@@ -173,8 +173,10 @@ for deg in degrees:
     deg_mse = mean_squared_error(y_test, y_test_pred_deg)
 
     plt.figure(figsize=(11, 5))
-    plt.plot(test_dates, y_test, label='Actual Peak Demand', color='black', linewidth=2, marker='o')
-    plt.plot(test_dates, y_test_pred_deg, label=f'Predicted (Degree {deg})', color='purple', linewidth=2, linestyle='--', marker='x')
+    plt.plot(test_dates, y_test, label='Actual Peak Demand',
+            color='black', linewidth=2, marker='o')
+    plt.plot(test_dates, y_test_pred_deg, label=f'Predicted (Degree {deg})',
+            color='purple', linewidth=2, linestyle='--', marker='x')
     plt.title(f'Actual vs Predicted Peak Demand - Polynomial Degree {deg} (Test R2: {deg_r2:.4f}, MSE: {deg_mse:.2f})')
     plt.xlabel('Date')
     plt.ylabel('Peak Demand (MW)')

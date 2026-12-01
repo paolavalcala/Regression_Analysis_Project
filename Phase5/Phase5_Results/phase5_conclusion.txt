@@ -1,0 +1,45 @@
+================================================================================================
+ALL PHASE 5 RESULTS (NO PCA & PCA)
+================================================================================================
+                model    pca                              setting  test_r2 test_mse best_acc final_acc conv_ep time_s
+    Linear Regression No PCA                              default   0.3198     0.76        -         -       -   4.20
+Polynomial Regression No PCA                             degree=1   0.3198     0.76        -         -       -   2.90
+Polynomial Regression No PCA                             degree=2  -0.0122     1.14        -         -       -   2.90
+Polynomial Regression No PCA                             degree=3  -6.5608     8.49        -         -       -   2.90
+Polynomial Regression No PCA                             degree=4 -12.9470    15.67        -         -       -   2.90
+               1D CNN No PCA       Number of Filters (filters=16)        -        -    0.815     0.704       8  17.10
+               1D CNN No PCA       Number of Filters (filters=32)        -        -    0.778     0.741      12  17.10
+               1D CNN No PCA       Number of Filters (filters=64)        -        -    0.815     0.741      25  17.10
+               1D CNN No PCA              Learning Rate (lr=0.01)        -        -    0.852     0.778      25  17.10
+               1D CNN No PCA             Learning Rate (lr=0.001)        -        -    0.741     0.741      18  17.10
+               1D CNN No PCA            Learning Rate (lr=0.0001)        -        -    0.704     0.704       1  17.10
+               1D CNN No PCA         Number of Epochs (epochs=15)        -        -    0.741     0.741      15  17.10
+               1D CNN No PCA         Number of Epochs (epochs=25)        -        -    0.741     0.741      25  17.10
+               1D CNN No PCA         Number of Epochs (epochs=40)        -        -    0.741     0.741      27  17.10
+               1D CNN No PCA       Activation Function (act=relu)        -        -    0.741     0.741      17  17.10
+               1D CNN No PCA Activation Function (act=leaky_relu)        -        -    0.741     0.704      25  17.10
+               1D CNN No PCA        Activation Function (act=elu)        -        -    0.741     0.704       6  17.10
+    Linear Regression    PCA                              default   0.4002     0.67        -         -       -   3.58
+Polynomial Regression    PCA                             degree=1   0.4002     0.67        -         -       -   3.00
+Polynomial Regression    PCA                             degree=2   0.4838     0.58        -         -       -   3.00
+Polynomial Regression    PCA                             degree=3 -13.7201    16.54        -         -       -   3.00
+Polynomial Regression    PCA                             degree=4  -9.0927    11.34        -         -       -   3.00
+               1D CNN    PCA       Number of Filters (filters=16)        -        -    0.741     0.741       6  15.90
+               1D CNN    PCA       Number of Filters (filters=32)        -        -    0.741     0.704      20  15.90
+               1D CNN    PCA       Number of Filters (filters=64)        -        -    0.741     0.667       8  15.90
+               1D CNN    PCA              Learning Rate (lr=0.01)        -        -    0.778     0.704      25  15.90
+               1D CNN    PCA             Learning Rate (lr=0.001)        -        -    0.778     0.704      25  15.90
+               1D CNN    PCA            Learning Rate (lr=0.0001)        -        -    0.778     0.741       1  15.90
+               1D CNN    PCA         Number of Epochs (epochs=15)        -        -    0.741     0.667      15  15.90
+               1D CNN    PCA         Number of Epochs (epochs=25)        -        -    0.741     0.741       5  15.90
+               1D CNN    PCA         Number of Epochs (epochs=40)        -        -    0.778     0.741      33  15.90
+               1D CNN    PCA       Activation Function (act=relu)        -        -    0.778     0.704      20  15.90
+               1D CNN    PCA Activation Function (act=leaky_relu)        -        -    0.741     0.741       8  15.90
+               1D CNN    PCA        Activation Function (act=elu)        -        -    0.741     0.667       9  15.90
+
+------------------------------------------------------------------------------------------------
+CONCLUSIONS
+------------------------------------------------------------------------------------------------
+Conclusion (Regression): Polynomial Regression [PCA] (degree=2) is the best model for continuous demand prediction (Test R2 = 0.4838, Test MSE = 0.58).
+Conclusion (3-Class CNN): 1D CNN [No PCA] (Learning Rate (lr=0.01)) is the best model for demand quantile classification (Best Test Acc = 0.852, Final Test Acc = 0.778, Conv @ Epoch 25).
+================================================================================================
