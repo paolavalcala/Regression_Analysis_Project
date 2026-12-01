@@ -1,35 +1,33 @@
 task,model,pca,setting,train_r2,test_r2,test_mse,best_test_acc,final_test_acc,convergence_epoch,runtime_sec
-regression,Linear Regression,No PCA,default,0.768,0.3198,0.76,,,,4.2012
-regression,Polynomial Regression,No PCA,degree=1,0.768,0.3198,0.76,,,,2.8992
-regression,Polynomial Regression,No PCA,degree=2,0.9279,-0.0122,1.14,,,,2.8992
-regression,Polynomial Regression,No PCA,degree=3,1.0,-6.5608,8.49,,,,2.8992
-regression,Polynomial Regression,No PCA,degree=4,1.0,-12.947,15.67,,,,2.8992
-classification_3class,1D CNN,No PCA,Number of Filters (filters=16),,,,0.815,0.704,8.0,17.0977
-classification_3class,1D CNN,No PCA,Number of Filters (filters=32),,,,0.778,0.741,12.0,17.0977
-classification_3class,1D CNN,No PCA,Number of Filters (filters=64),,,,0.815,0.741,25.0,17.0977
-classification_3class,1D CNN,No PCA,Learning Rate (lr=0.01),,,,0.852,0.778,25.0,17.0977
-classification_3class,1D CNN,No PCA,Learning Rate (lr=0.001),,,,0.741,0.741,18.0,17.0977
-classification_3class,1D CNN,No PCA,Learning Rate (lr=0.0001),,,,0.704,0.704,1.0,17.0977
-classification_3class,1D CNN,No PCA,Number of Epochs (epochs=15),,,,0.741,0.741,15.0,17.0977
-classification_3class,1D CNN,No PCA,Number of Epochs (epochs=25),,,,0.741,0.741,25.0,17.0977
-classification_3class,1D CNN,No PCA,Number of Epochs (epochs=40),,,,0.741,0.741,27.0,17.0977
-classification_3class,1D CNN,No PCA,Activation Function (act=relu),,,,0.741,0.741,17.0,17.0977
-classification_3class,1D CNN,No PCA,Activation Function (act=leaky_relu),,,,0.741,0.704,25.0,17.0977
-classification_3class,1D CNN,No PCA,Activation Function (act=elu),,,,0.741,0.704,6.0,17.0977
-regression,Linear Regression,PCA,default,0.7438,0.4002,0.67,,,,3.5819
-regression,Polynomial Regression,PCA,degree=1,0.7438,0.4002,0.67,,,,2.9996
-regression,Polynomial Regression,PCA,degree=2,0.8449,0.4838,0.58,,,,2.9996
-regression,Polynomial Regression,PCA,degree=3,0.9639,-13.7201,16.54,,,,2.9996
-regression,Polynomial Regression,PCA,degree=4,1.0,-9.0927,11.34,,,,2.9996
-classification_3class,1D CNN,PCA,Number of Filters (filters=16),,,,0.741,0.741,6.0,15.8974
-classification_3class,1D CNN,PCA,Number of Filters (filters=32),,,,0.741,0.704,20.0,15.8974
-classification_3class,1D CNN,PCA,Number of Filters (filters=64),,,,0.741,0.667,8.0,15.8974
-classification_3class,1D CNN,PCA,Learning Rate (lr=0.01),,,,0.778,0.704,25.0,15.8974
-classification_3class,1D CNN,PCA,Learning Rate (lr=0.001),,,,0.778,0.704,25.0,15.8974
-classification_3class,1D CNN,PCA,Learning Rate (lr=0.0001),,,,0.778,0.741,1.0,15.8974
-classification_3class,1D CNN,PCA,Number of Epochs (epochs=15),,,,0.741,0.667,15.0,15.8974
-classification_3class,1D CNN,PCA,Number of Epochs (epochs=25),,,,0.741,0.741,5.0,15.8974
-classification_3class,1D CNN,PCA,Number of Epochs (epochs=40),,,,0.778,0.741,33.0,15.8974
-classification_3class,1D CNN,PCA,Activation Function (act=relu),,,,0.778,0.704,20.0,15.8974
-classification_3class,1D CNN,PCA,Activation Function (act=leaky_relu),,,,0.741,0.741,8.0,15.8974
-classification_3class,1D CNN,PCA,Activation Function (act=elu),,,,0.741,0.667,9.0,15.8974
+regression,Linear Regression,No PCA,default,0.768,0.3198,0.76,,,,3.6164
+regression,Polynomial Regression,No PCA,degree=2,0.9279,-0.0122,1.14,,,,2.758
+regression,Polynomial Regression,No PCA,degree=3,1.0,-6.5608,8.49,,,,2.758
+regression,Polynomial Regression,No PCA,degree=4,1.0,-12.947,15.67,,,,2.758
+classification_3class,1D CNN,No PCA,Number of Filters (filters=16),,,,0.815,0.704,8.0,17.1955
+classification_3class,1D CNN,No PCA,Number of Filters (filters=32),,,,0.778,0.741,12.0,17.1955
+classification_3class,1D CNN,No PCA,Number of Filters (filters=64),,,,0.815,0.741,25.0,17.1955
+classification_3class,1D CNN,No PCA,Learning Rate (lr=0.01),,,,0.852,0.778,25.0,17.1955
+classification_3class,1D CNN,No PCA,Learning Rate (lr=0.001),,,,0.741,0.741,18.0,17.1955
+classification_3class,1D CNN,No PCA,Learning Rate (lr=0.0001),,,,0.704,0.704,1.0,17.1955
+classification_3class,1D CNN,No PCA,Number of Epochs (epochs=15),,,,0.741,0.741,15.0,17.1955
+classification_3class,1D CNN,No PCA,Number of Epochs (epochs=25),,,,0.741,0.741,25.0,17.1955
+classification_3class,1D CNN,No PCA,Number of Epochs (epochs=40),,,,0.741,0.741,27.0,17.1955
+classification_3class,1D CNN,No PCA,Activation Function (act=relu),,,,0.741,0.741,17.0,17.1955
+classification_3class,1D CNN,No PCA,Activation Function (act=leaky_relu),,,,0.741,0.704,25.0,17.1955
+classification_3class,1D CNN,No PCA,Activation Function (act=elu),,,,0.741,0.704,6.0,17.1955
+regression,Linear Regression,PCA,default,0.7438,0.4002,0.67,,,,3.1513
+regression,Polynomial Regression,PCA,degree=2,0.8449,0.4838,0.58,,,,3.7131
+regression,Polynomial Regression,PCA,degree=3,0.9639,-13.7201,16.54,,,,3.7131
+regression,Polynomial Regression,PCA,degree=4,1.0,-9.0927,11.34,,,,3.7131
+classification_3class,1D CNN,PCA,Number of Filters (filters=16),,,,0.741,0.741,6.0,18.7469
+classification_3class,1D CNN,PCA,Number of Filters (filters=32),,,,0.741,0.704,20.0,18.7469
+classification_3class,1D CNN,PCA,Number of Filters (filters=64),,,,0.741,0.667,8.0,18.7469
+classification_3class,1D CNN,PCA,Learning Rate (lr=0.01),,,,0.778,0.704,25.0,18.7469
+classification_3class,1D CNN,PCA,Learning Rate (lr=0.001),,,,0.778,0.704,25.0,18.7469
+classification_3class,1D CNN,PCA,Learning Rate (lr=0.0001),,,,0.778,0.741,1.0,18.7469
+classification_3class,1D CNN,PCA,Number of Epochs (epochs=15),,,,0.741,0.667,15.0,18.7469
+classification_3class,1D CNN,PCA,Number of Epochs (epochs=25),,,,0.741,0.741,5.0,18.7469
+classification_3class,1D CNN,PCA,Number of Epochs (epochs=40),,,,0.778,0.741,33.0,18.7469
+classification_3class,1D CNN,PCA,Activation Function (act=relu),,,,0.778,0.704,20.0,18.7469
+classification_3class,1D CNN,PCA,Activation Function (act=leaky_relu),,,,0.741,0.741,8.0,18.7469
+classification_3class,1D CNN,PCA,Activation Function (act=elu),,,,0.741,0.667,9.0,18.7469

@@ -97,7 +97,7 @@ X_train_scaled = scaler.fit_transform(X_train)
 X_test_scaled = scaler.transform(X_test)
 
 # HYPERPARAMETER TUNING LOOP: POLYNOMIAL DEGREES 1 TO 4
-degrees = [1, 2, 3, 4]
+degrees = [2, 3, 4]
 train_r2s = []
 test_r2s = []
 test_mses = []

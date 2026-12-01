@@ -106,7 +106,7 @@ preprocessor = ColumnTransformer(transformers=[
 ])
 
 # HYPERPARAMETER TUNING LOOP: POLYNOMIAL DEGREES 1 TO 4 WITH PCA
-degrees = [1, 2, 3, 4]
+degrees = [2, 3, 4]
 train_r2s = []
 test_r2s = []
 test_mses = []
