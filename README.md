@@ -1,9 +1,9 @@
-# Regression_Analysis_Project
-
 # Predicting Inland Empire Grid Strain During Extreme Heat Events Using Regression Analysis and CNN
 
 **Authors:** Paola Alcala, Trinie Ngo, Angel Gonzalez-Villeda
+
 **Institution:** University of California Riverside
+
 **Contact:** `palca017@ucr.edu`, `tngo108@ucr.edu`, `agonz1132@ucr.edu`
 
 ## Overview
