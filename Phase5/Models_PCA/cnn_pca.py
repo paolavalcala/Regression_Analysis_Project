@@ -309,3 +309,30 @@ for sweep_title, runs in sweeps.items():
             f"| Convergence Epoch: {r['convergence_epoch']} "
             f"| Time: {r['fit_time_sec']:.4f}s"
         )
+
+# SUMMARY COMPARISON PLOT ACROSS ALL PCA CNN SWEEPS
+labels = []
+best_accs = []
+final_accs = []
+
+for sweep_title, runs in sweeps.items():
+    for name, r in runs.items():
+        labels.append(f"{sweep_title[:6]}: {name}")
+        best_accs.append(r["best_test_acc"])
+        final_accs.append(r["final_test_acc"])
+
+x = np.arange(len(labels))
+width = 0.38
+
+plt.figure(figsize=(12, 5.2))
+plt.bar(x - width / 2, best_accs, width, label="Best Test Accuracy", color="#1f77b4")
+plt.bar(x + width / 2, final_accs, width, label="Final Test Accuracy", color="#ff7f0e")
+plt.ylabel("Accuracy")
+plt.title("1D CNN (PCA) Best vs. Final Test Accuracy Across Hyperparameter Sweeps")
+plt.xticks(x, labels, rotation=35, ha="right")
+plt.ylim(0, 1.05)
+plt.grid(True, axis="y", linestyle="--", alpha=0.4)
+plt.legend()
+plt.tight_layout()
+plt.savefig(graphs_dir / "cnn_pca_results.png", dpi=300)
+plt.close()

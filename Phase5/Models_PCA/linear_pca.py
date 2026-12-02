@@ -123,6 +123,26 @@ print("Test R2 :", round(r2_score(y_test, y_test_pred), 4))
 print("Test MSE:", round(mean_squared_error(y_test, y_test_pred), 2))
 print(f"Fit Time: {fit_time:.5f}s")
 
+# PLOT PCA EXPLAINED VARIANCE (WEATHER FEATURES, TRAIN SET)
+evr = fitted_pca.explained_variance_ratio_
+cum_evr = np.cumsum(evr)
+components = np.arange(1, len(evr) + 1)
+
+plt.figure(figsize=(8, 4.8))
+plt.bar(components, evr, alpha=0.75, color='#1f77b4', label='Individual Explained Variance')
+plt.plot(components, cum_evr, marker='o', color='crimson', linewidth=2, label='Cumulative Explained Variance')
+plt.axhline(0.95, color='gray', linestyle='--', linewidth=1.3, label='95% Variance Threshold')
+plt.title('PCA Explained Variance Across Weather Features (Train Split)')
+plt.xlabel('Principal Component')
+plt.ylabel('Explained Variance Ratio')
+plt.xticks(components)
+plt.ylim(0, 1.05)
+plt.grid(True, linestyle='--', alpha=0.4)
+plt.legend()
+plt.tight_layout()
+plt.savefig(graphs_dir / "pca_explained_variance.png", dpi=300)
+plt.close()
+
 # PLOT ACTUAL VS PREDICTED ON TEST SET
 plt.figure(figsize=(11, 5))
 plt.plot(test_dates, y_test.values, label='Actual Peak Demand', color='black', linewidth=2, marker='o')
